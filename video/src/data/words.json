@@ -1,0 +1,305 @@
+{
+  "source": "Reading speed (2.3 words/s, no voiceover)",
+  "audio": null,
+  "duration": 26.85,
+  "lines": [
+    {
+      "text": "Everyone thinks you need expensive paid AI subscriptions just to make one great YouTube video.",
+      "start": 0.4,
+      "end": 6.757,
+      "words": [
+        {
+          "w": "Everyone",
+          "start": 0.4,
+          "end": 1.0
+        },
+        {
+          "w": "thinks",
+          "start": 1.052,
+          "end": 1.532
+        },
+        {
+          "w": "you",
+          "start": 1.574,
+          "end": 1.814
+        },
+        {
+          "w": "need",
+          "start": 1.835,
+          "end": 2.155
+        },
+        {
+          "w": "expensive",
+          "start": 2.183,
+          "end": 2.783
+        },
+        {
+          "w": "paid",
+          "start": 2.835,
+          "end": 3.155
+        },
+        {
+          "w": "AI",
+          "start": 3.183,
+          "end": 3.423
+        },
+        {
+          "w": "subscriptions",
+          "start": 3.443,
+          "end": 4.043
+        },
+        {
+          "w": "just",
+          "start": 4.096,
+          "end": 4.416
+        },
+        {
+          "w": "to",
+          "start": 4.443,
+          "end": 4.683
+        },
+        {
+          "w": "make",
+          "start": 4.704,
+          "end": 5.024
+        },
+        {
+          "w": "one",
+          "start": 5.052,
+          "end": 5.292
+        },
+        {
+          "w": "great",
+          "start": 5.313,
+          "end": 5.713
+        },
+        {
+          "w": "YouTube",
+          "start": 5.748,
+          "end": 6.308
+        },
+        {
+          "w": "video.",
+          "start": 6.357,
+          "end": 6.757
+        }
+      ]
+    },
+    {
+      "text": "What if a completely free ChatGPT account is all you actually need?",
+      "start": 7.541,
+      "end": 12.383,
+      "words": [
+        {
+          "w": "What",
+          "start": 7.541,
+          "end": 7.861
+        },
+        {
+          "w": "if",
+          "start": 7.889,
+          "end": 8.129
+        },
+        {
+          "w": "a",
+          "start": 8.15,
+          "end": 8.39
+        },
+        {
+          "w": "completely",
+          "start": 8.411,
+          "end": 9.011
+        },
+        {
+          "w": "free",
+          "start": 9.063,
+          "end": 9.383
+        },
+        {
+          "w": "ChatGPT",
+          "start": 9.411,
+          "end": 9.971
+        },
+        {
+          "w": "account",
+          "start": 10.02,
+          "end": 10.58
+        },
+        {
+          "w": "is",
+          "start": 10.628,
+          "end": 10.868
+        },
+        {
+          "w": "all",
+          "start": 10.889,
+          "end": 11.129
+        },
+        {
+          "w": "you",
+          "start": 11.15,
+          "end": 11.39
+        },
+        {
+          "w": "actually",
+          "start": 11.411,
+          "end": 12.011
+        },
+        {
+          "w": "need?",
+          "start": 12.063,
+          "end": 12.383
+        }
+      ]
+    },
+    {
+      "text": "Compare one hundred forty-seven dollars a month against zero dollars with free open-source code.",
+      "start": 13.161,
+      "end": 19.829,
+      "words": [
+        {
+          "w": "Compare",
+          "start": 13.161,
+          "end": 13.721
+        },
+        {
+          "w": "one",
+          "start": 13.77,
+          "end": 14.01
+        },
+        {
+          "w": "hundred",
+          "start": 14.03,
+          "end": 14.59
+        },
+        {
+          "w": "forty-seven",
+          "start": 14.639,
+          "end": 15.239
+        },
+        {
+          "w": "dollars",
+          "start": 15.291,
+          "end": 15.851
+        },
+        {
+          "w": "a",
+          "start": 15.9,
+          "end": 16.14
+        },
+        {
+          "w": "month",
+          "start": 16.161,
+          "end": 16.561
+        },
+        {
+          "w": "against",
+          "start": 16.596,
+          "end": 17.156
+        },
+        {
+          "w": "zero",
+          "start": 17.204,
+          "end": 17.524
+        },
+        {
+          "w": "dollars",
+          "start": 17.552,
+          "end": 18.112
+        },
+        {
+          "w": "with",
+          "start": 18.161,
+          "end": 18.481
+        },
+        {
+          "w": "free",
+          "start": 18.509,
+          "end": 18.829
+        },
+        {
+          "w": "open-source",
+          "start": 18.857,
+          "end": 19.457
+        },
+        {
+          "w": "code.",
+          "start": 19.509,
+          "end": 19.829
+        }
+      ]
+    },
+    {
+      "text": "Drop your prompt, generate free AI voiceover, and render in crisp 1080p today.",
+      "start": 20.607,
+      "end": 26.05,
+      "words": [
+        {
+          "w": "Drop",
+          "start": 20.607,
+          "end": 20.927
+        },
+        {
+          "w": "your",
+          "start": 20.954,
+          "end": 21.274
+        },
+        {
+          "w": "prompt,",
+          "start": 21.302,
+          "end": 21.782
+        },
+        {
+          "w": "generate",
+          "start": 21.824,
+          "end": 22.424
+        },
+        {
+          "w": "free",
+          "start": 22.476,
+          "end": 22.796
+        },
+        {
+          "w": "AI",
+          "start": 22.824,
+          "end": 23.064
+        },
+        {
+          "w": "voiceover,",
+          "start": 23.085,
+          "end": 23.685
+        },
+        {
+          "w": "and",
+          "start": 23.737,
+          "end": 23.977
+        },
+        {
+          "w": "render",
+          "start": 23.998,
+          "end": 24.478
+        },
+        {
+          "w": "in",
+          "start": 24.52,
+          "end": 24.76
+        },
+        {
+          "w": "crisp",
+          "start": 24.78,
+          "end": 25.18
+        },
+        {
+          "w": "1080p",
+          "start": 25.215,
+          "end": 25.615
+        },
+        {
+          "w": "today.",
+          "start": 25.65,
+          "end": 26.05
+        }
+      ]
+    }
+  ]
+}

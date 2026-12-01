@@ -1,0 +1,26 @@
+# Secrets (NEVER commit .env!)
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+video/node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Render outputs & temporary analysis
+video/out/
+analysis/
+audio_cache/
+*.log
+
+# Large local media
+reference/*.mp4
+reference/*.mov
+reference/*.webm
+video/public/voice.mp3
+video/public/voice.wav
+video/public/music.wav
+video/public/sfx/
